@@ -1,2 +1,2 @@
 # mdjafarhasnan.github
-This is my porfolio.
+This is my portfolio.
